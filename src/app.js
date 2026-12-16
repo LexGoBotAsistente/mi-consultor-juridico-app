@@ -56,6 +56,16 @@ function createApp() {
   }));
 
   app.use(require('./log').requests());
+  app.get('/', (_req, res) => {
+    res.json({
+      ok: true,
+      servicio: 'mi-consultor-juridico-app',
+      salud: '/api/health',
+      info: '/api/public/info',
+    });
+  });
+  // Salud (Fase 7): para el balanceador o el hosting. No revela datos ni configuración.
+  app.get('/api/health', (_req, res) => res.json({ estado: 'ok' }));
   // Salud (Fase 7): para el balanceador o el hosting. No revela datos ni configuración.
   app.get('/api/health', (_req, res) => res.json({ estado: 'ok' }));
   app.get('/api/ready', (_req, res) => {
