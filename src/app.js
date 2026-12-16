@@ -56,6 +56,7 @@ function createApp() {
   }));
 
   app.use(require('./log').requests());
+  app.use(express.static(path.join(__dirname, '..', 'public')));
   app.get('/', (_req, res) => {
     res.json({
       ok: true,
