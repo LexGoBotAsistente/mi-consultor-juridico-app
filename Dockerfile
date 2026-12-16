@@ -21,7 +21,6 @@ COPY scripts ./scripts
 # Usuario sin privilegios y carpeta de datos persistente.
 RUN mkdir -p /data && chown -R node:node /data
 USER node
-VOLUME ["/data"]
 EXPOSE 3000
 
 HEALTHCHECK --interval=30s --timeout=5s --start-period=20s --retries=3 \
