@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portal de clientes — Mi Consultor Jurídico</title>
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="container block" id="contenido">
+  <div class="grid c2">
+    <form class="card" id="login-form">
+      <h1 class="section-title">Iniciar sesión</h1>
+      <div id="login-msg"></div>
+      <label for="l-email">Correo electrónico</label><input id="l-email" name="email" type="email" autocomplete="username" required>
+      <label for="l-pass">Contraseña</label><input id="l-pass" name="password" type="password" autocomplete="current-password" required>
+      <p><button class="btn" type="submit">Ingresar</button></p>
+    </form>
+    <form class="card" id="register-form">
+      <h2 class="section-title">Crear cuenta</h2>
+      <div id="reg-msg"></div>
+      <label for="r-name">Nombre completo o razón social</label><input id="r-name" name="full_name" required maxlength="120">
+      <div class="row">
+        <div><label for="r-doctype">Tipo de documento</label><select id="r-doctype" name="doc_type"><option>CC</option><option>CE</option><option>NIT</option><option>PA</option><option>TI</option></select></div>
+        <div><label for="r-doc">Número</label><input id="r-doc" name="doc_number" maxlength="30"></div>
+      </div>
+      <div class="row">
+        <div><label for="r-email">Correo</label><input id="r-email" name="email" type="email" autocomplete="email" required></div>
+        <div><label for="r-phone">Celular / WhatsApp</label><input id="r-phone" name="phone" maxlength="40"></div>
+      </div>
+      <label for="r-pass">Contraseña</label><input id="r-pass" name="password" type="password" autocomplete="new-password" required minlength="10">
+      <p class="help">Mínimo 10 caracteres, con letras y números.</p>
+      <label class="check"><input type="checkbox" name="is_company"> Es una empresa</label>
+      <label class="check"><input type="checkbox" name="consent" required> Autorizo de manera previa, expresa e informada el tratamiento de mis datos personales conforme a la <a href="/privacidad.html" target="_blank">política de tratamiento de datos</a> (Ley 1581 de 2012) y acepto los <a href="/terminos.html" target="_blank">términos del servicio</a>.</label>
+      <p><button class="btn gold" type="submit">Crear cuenta</button></p>
+    </form>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="/js/common.js"></script>
+<script src="/js/accesibilidad.js"></script>
+<script src="/js/login.js"></script>
+</body>
+</html>
