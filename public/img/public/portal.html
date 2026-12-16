@@ -1,0 +1,33 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mi portal — Mi Consultor Jurídico</title>
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<header id="site-header"></header>
+<div class="app">
+  <nav class="sidebar" aria-label="Secciones del portal" role="tablist">
+    <button role="tab" data-tab="resumen">Resumen</button>
+    <button role="tab" data-tab="solicitar">Solicitar asesoría</button>
+    <button role="tab" data-tab="expedientes">Mis expedientes</button>
+    <button role="tab" data-tab="citas">Citas virtuales</button>
+    <button role="tab" data-tab="pagos">Pagos y facturas</button>
+    <button role="tab" data-tab="dialogo">Diálogo y acuerdos</button>
+    <button role="tab" data-tab="apoyo">Apoyo familiar</button>
+    <button role="tab" data-tab="mensajes">Mensajes</button>
+    <button role="tab" data-tab="cuenta">Mi cuenta</button>
+    <button role="tab" data-tab="notificaciones">Notificaciones <span class="count hidden" id="unread"></span></button>
+  </nav>
+  <main class="main" id="view" tabindex="-1"></main>
+</div>
+<script src="/js/common.js"></script>
+<script src="/js/accesibilidad.js"></script>
+<script src="/js/documentos.js"></script>
+<script src="/js/especialidades.js"></script>
+<script src="/js/seguridad.js"></script>
+<script src="/js/inclusivo.js"></script>
+<script src="/js/portal.js"></script>
+</body>
+</html>

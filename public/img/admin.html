@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Panel del bufete — Mi Consultor Jurídico</title>
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<header id="site-header"></header>
+<div class="app">
+  <nav class="sidebar" aria-label="Secciones del panel" role="tablist">
+    <button role="tab" data-tab="tablero">Tablero</button>
+    <button role="tab" data-tab="revision" data-roles="lawyer,admin">Revisión de documentos <span class="count hidden" id="pending"></span></button>
+    <button role="tab" data-tab="solicitudes" data-roles="lawyer,admin,assistant,sales">Solicitudes</button>
+    <button role="tab" data-tab="expedientes" data-roles="lawyer,admin,assistant">Expedientes</button>
+    <button role="tab" data-tab="clientes">Clientes</button>
+    <button role="tab" data-tab="seguimiento" data-roles="lawyer,admin,assistant">Seguimiento</button>
+    <button role="tab" data-tab="citas" data-roles="lawyer,admin,assistant,sales">Agenda</button>
+    <button role="tab" data-tab="catalogo">Catálogo por niveles</button>
+    <button role="tab" data-tab="contrataciones" data-roles="lawyer,admin,sales,assistant">Contrataciones</button>
+    <button role="tab" data-tab="propuestas" data-roles="admin,sales">Propuestas comerciales</button>
+    <button role="tab" data-tab="devoluciones" data-roles="lawyer,admin">Devoluciones</button>
+    <button role="tab" data-tab="pagos" data-roles="lawyer,admin,sales,assistant">Pagos</button>
+    <button role="tab" data-tab="dialogo" data-roles="lawyer,admin,assistant">Diálogo y acuerdos</button>
+    <button role="tab" data-tab="biblioteca" data-roles="lawyer,admin">Biblioteca normativa</button>
+    <button role="tab" data-tab="calidad" data-roles="lawyer,admin">Calidad y experiencia</button>
+    <button role="tab" data-tab="informes" data-roles="admin,sales,lawyer,assistant">Informes</button>
+    <button role="tab" data-tab="mishonorarios" data-roles="lawyer">Mis honorarios</button>
+    <button role="tab" data-tab="finanzas" data-roles="admin">Dirección financiera y de talento</button>
+    <button role="tab" data-tab="config" data-admin>Configuración</button>
+    <button role="tab" data-tab="usuarios" data-admin>Usuarios, roles y permisos</button>
+    <button role="tab" data-tab="integraciones" data-admin>Integraciones externas</button>
+    <button role="tab" data-tab="auditoria" data-admin>Auditoría e integraciones</button>
+    <button role="tab" data-tab="incidentes">Incidentes de seguridad</button>
+    <button role="tab" data-tab="seguridad">Mi seguridad</button>
+  </nav>
+  <main class="main" id="view" tabindex="-1"></main>
+</div>
+<script src="/js/common.js"></script>
+<script src="/js/accesibilidad.js"></script>
+<script src="/js/seguridad.js"></script>
+<script src="/js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,24 @@
+<!doctype html>
+<html lang="es-CO">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Pago en línea — Mi Consultor Jurídico</title>
+<link rel="icon" href="/favicon.svg"><link rel="stylesheet" href="/css/styles.css">
+</head>
+<body>
+<header id="site-header"></header>
+<main class="container block" id="contenido">
+  <div class="card">
+    <h1 class="section-title">Pasarela de pagos (modo de prueba)</h1>
+    <div class="alert warn">Este es un <strong>simulador</strong>. La pasarela real (Wompi, PayU o Mercado Pago) aún no está conectada. No ingrese datos de tarjetas: el bufete nunca los recibe ni los almacena; el pago real se hará en la página segura del proveedor.</div>
+    <div id="order"></div>
+    <div id="msg"></div>
+    <p><button class="btn ok" id="approve">Simular pago aprobado</button> <button class="btn danger" id="decline">Simular pago rechazado</button> <a class="btn ghost" href="/portal.html#pagos">Volver al portal</a></p>
+  </div>
+</main>
+<footer id="site-footer"></footer>
+<script src="/js/common.js"></script>
+<script src="/js/accesibilidad.js"></script>
+<script src="/js/pago.js"></script>
+</body>
+</html>
